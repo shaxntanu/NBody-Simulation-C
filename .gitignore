@@ -1,0 +1,22 @@
+# Compiled files
+*.o
+*.exe
+nbody
+
+# SDL2 downloads
+SDL2-*.zip
+SDL2-*/
+
+# DLL files
+*.dll
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
